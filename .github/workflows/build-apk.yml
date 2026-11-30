@@ -21,6 +21,7 @@ jobs:
         run: |
           mkdir -p www
           cp index.html www/index.html
+          cp config.js www/config.js
       - run: npm install
       - run: npx cap add android
       - name: Travar em retrato
