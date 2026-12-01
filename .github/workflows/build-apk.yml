@@ -29,7 +29,8 @@ jobs:
           mkdir -p assets
           cp icon-only.png assets/icon-only.png
           cp icon-foreground.png assets/icon-foreground.png
-          npx --yes @capacitor/assets generate --android --iconBackgroundColor '#2563eb' --iconBackgroundColorDark '#1e3a8a'
+          cp icon-background.png assets/icon-background.png
+          npx --yes @capacitor/assets generate --android
       - name: Travar em retrato
         run: sed -i 's/<activity /<activity android:screenOrientation="portrait" /' android/app/src/main/AndroidManifest.xml
       - run: npx cap sync android
